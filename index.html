@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Маркетингова місткість ринку</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Розрахунок місткості ринку</h1>
+
+      <div class="grid">
+        <label
+          >Чисельність населення (N)
+          <input type="number" id="n" value="27800" />
+        </label>
+
+        <label
+          >Дохід на особу (D), грн
+          <input type="number" id="d" value="6000" />
+        </label>
+
+        <label
+          >K1 (% на продукти)
+          <input type="number" id="k1" value="32" />
+        </label>
+
+        <label
+          >K2 (% на кондитерські)
+          <input type="number" id="k2" value="6" />
+        </label>
+
+        <label
+          >K3 (% на цукерки)
+          <input type="number" id="k3" value="47" />
+        </label>
+
+        <label
+          >K4 (% на карамель)
+          <input type="number" id="k4" value="25" />
+        </label>
+      </div>
+
+      <button onclick="calculate()">Розрахувати</button>
+
+      <div id="results" class="results"></div>
+
+      <canvas id="chart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
